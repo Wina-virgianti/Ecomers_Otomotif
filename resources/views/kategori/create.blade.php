@@ -1,0 +1,13 @@
+@extends('layouts.main')
+
+@section('title', 'Tambah Kategori')
+
+@section('content')
+    <div class="row">
+        <form class="card col-lg-6" action="{{ route('kategori.store') }}" method="POST">
+            <div class="card-body">
+                @include('kategori.partials._form')
+            </div>
+        </form>
+    </div>
+@endsection
